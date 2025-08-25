@@ -5,10 +5,10 @@
   },
   {
     "pipedriveKey": "email",
-    "inputKey": "emailAdress"
+    "inputKey": "emailAddress"
   },
   {
     "pipedriveKey": "phone",
-    "inputKey": "phone.home"
+    "inputKey": "phoneNumber.home"
   }
 ]
